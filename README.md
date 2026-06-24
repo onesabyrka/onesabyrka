@@ -1,6 +1,6 @@
 # Hello world! I'm Sabyrka ✨
 
-### Frontend Developer
+### Software Developer
 
 🪐 **Current Focus:** Mastering the core: HTML5, CSS3/SCSS, and modern JavaScript <br />
 🚀 **Engineering Approach:** Writing clean, scalable code using BEM, linters, and formatters <br />
